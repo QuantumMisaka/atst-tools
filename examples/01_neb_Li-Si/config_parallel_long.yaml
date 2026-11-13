@@ -11,6 +11,7 @@ calculation:
   parallel: true
   optimizer: FIRE
   max_steps: 50
+  endpoint_singlepoint: always
 
 calculator:
   name: abacus
@@ -43,8 +44,8 @@ calculator:
         pseudo_dir: ../data
         orbital_dir: ../data
         pseudopotentials:
-           Li: Li_ONCV_PBE-1.2.upf
-           Si: Si_ONCV_PBE-1.2.upf
+           Li: Li.upf
+           Si: Si.upf
         basissets:
-           Li: Li_gga_8au_100Ry_4s1p.orb
-           Si: Si_gga_8au_100Ry_2s2p1d.orb
+           Li: Li_gga_9au_100Ry_4s1p.orb
+           Si: Si_gga_7au_100Ry_2s2p1d.orb

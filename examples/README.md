@@ -15,6 +15,23 @@ The examples are organized by chemical system and method to demonstrate the vers
 
 ### 1. Basic Examples (Li Diffusion)
 *   `01_neb_Li-Si/`: **Li diffusion in Si**. A simple, fast-running NEB example suitable for getting started; the main NEB configs use bounded two-stage CI-NEB warm-up.
+    The [staged APNS guide](01_neb_Li-Si/README.md) compares full image-parallel
+    NEB with an independent 0.8 coarse path followed by Sella or CCQN.
+
+The Li–Si ABACUS configurations use APNS efficiency pseudopotentials and orbitals:
+`Li.upf`, `Si.upf`, `Li_gga_9au_100Ry_4s1p.orb`, and
+`Si_gga_7au_100Ry_2s2p1d.orb` in `data/`, with a 100 Ry cutoff.
+The 0.618346 eV barrier and 18:41 runtime in the historical reference results
+were obtained with the previous ONCV/8 au resource set. Paimon's 2026-11-13 SAI
+APNS run used three image-parallel GPUs and converged in 7:37 (job `2426088`):
+the discrete-image barrier was 0.595455 eV and NEB fmax was 0.038321 eV/Å.
+The independent rough NEB plus Sella route took 0:57 + 7:55 and gave a
+0.589518 eV barrier. A Li-only vibration check found one imaginary mode
+(211.264i cm⁻¹) along the [111] diffusion direction.
+The same coarse candidate refined with CCQN gave 0.592123 eV in 8:46.
+The fmax/CI comparison supports retaining 0.8 for this representative case;
+`01_neb_Li-Si/staged_d2s.py` prepares the corresponding ordinary YAML stages
+from actual endpoint and candidate handoffs.
 
 ### 2. Surface Reactions (H2 on Au(111))
 *   `02_neb_H2-Au/`: **H2 dissociation on Au(111)**. Demonstrates NEB on a metal surface; the main configs use two-stage CI-NEB, and `config_two_stage*.yaml` are short curated configurations.

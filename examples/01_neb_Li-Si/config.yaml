@@ -10,13 +10,19 @@ calculation:
   algorism: improvedtangent
   parallel: true
   optimizer: FIRE
-  max_steps: 200
+  max_steps: 100
+  endpoint_singlepoint: always
+  endpoint_optimization:
+    enabled: true
+    skip_if_has_results: false
+    fmax: 0.05
+    max_steps: 30
 
 calculator:
   name: abacus
   abacus:
     command: abacus
-    mpi: 4
+    mpi: 1
     omp: 1
     directory: run_neb
     kpts: [2, 2, 2]
@@ -43,8 +49,8 @@ calculator:
         pseudo_dir: ../data
         orbital_dir: ../data
         pseudopotentials:
-           Li: Li_ONCV_PBE-1.2.upf
-           Si: Si_ONCV_PBE-1.2.upf
+           Li: Li.upf
+           Si: Si.upf
         basissets:
-           Li: Li_gga_8au_100Ry_4s1p.orb
-           Si: Si_gga_8au_100Ry_2s2p1d.orb
+           Li: Li_gga_9au_100Ry_4s1p.orb
+           Si: Si_gga_7au_100Ry_2s2p1d.orb
