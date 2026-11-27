@@ -22,14 +22,14 @@ The Li–Si ABACUS configurations use APNS efficiency pseudopotentials and orbit
 `Li.upf`, `Si.upf`, `Li_gga_9au_100Ry_4s1p.orb`, and
 `Si_gga_7au_100Ry_2s2p1d.orb` in `data/`, with a 100 Ry cutoff.
 The 0.618346 eV barrier and 18:41 runtime in the historical reference results
-were obtained with the previous ONCV/8 au resource set. Paimon's 2026-11-13 SAI
-APNS run used three image-parallel GPUs and converged in 7:37 (job `2426088`):
+were obtained with the previous ONCV/8 au resource set. Paimon's 2026-11-13
+APNS run used three image-parallel GPUs and converged in 7:37 (record `2426088`):
 the discrete-image barrier was 0.595455 eV and NEB fmax was 0.038321 eV/Å.
 The independent rough NEB plus Sella route took 0:57 + 7:55 and gave a
 0.589518 eV barrier. A Li-only vibration check found one imaginary mode
 (211.264i cm⁻¹) along the [111] diffusion direction.
 The same coarse candidate refined with CCQN gave 0.592123 eV in 8:46.
-The fmax/CI comparison supports retaining 0.8 for this representative case;
+The coarse-path force comparison supports retaining 0.8 for this representative case;
 `01_neb_Li-Si/staged_d2s.py` prepares the corresponding ordinary YAML stages
 from actual endpoint and candidate handoffs.
 
