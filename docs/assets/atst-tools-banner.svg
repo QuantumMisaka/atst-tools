@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" width="1600" height="620">
+  <title>ATST-Tools D2S Workflow Banner</title>
+  <g id="rough-neb-stage">
+    <line x1="120" y1="485" x2="245" y2="338" stroke="#3B6291" stroke-width="14" stroke-dasharray="22 18" stroke-linecap="round"/>
+    <line x1="255" y1="326" x2="345" y2="215" stroke="#3B6291" stroke-width="14" stroke-dasharray="22 18" stroke-linecap="round"/>
+    <line x1="415" y1="215" x2="505" y2="326" stroke="#3B6291" stroke-width="14" stroke-dasharray="22 18" stroke-linecap="round"/>
+    <line x1="515" y1="338" x2="640" y2="485" stroke="#3B6291" stroke-width="14" stroke-dasharray="22 18" stroke-linecap="round"/>
+    <circle cx="250" cy="332" r="26" fill="#3B6291"/>
+    <circle cx="510" cy="332" r="26" fill="#3B6291"/>
+    <circle cx="120" cy="485" r="32" fill="#1B365D"/>
+    <circle cx="640" cy="485" r="32" fill="#1B365D"/>
+    <circle cx="380" cy="175" r="44" fill="none" stroke="#F97316" stroke-width="14" stroke-dasharray="22 12"/>
+  </g>
+  <g id="d2s-handoff">
+    <path d="M 455,180 Q 725,250 1030,263" fill="none" stroke="#EA580C" stroke-width="14" stroke-linecap="round"/>
+    <polygon points="1068,265 1016,236 1016,292" fill="#EA580C"/>
+  </g>
+  <g id="refined-ts-stage">
+    <path d="M 885,485 C 1005,485 1075,335 1190,335 C 1305,335 1375,485 1495,485" fill="none" stroke="#3B6291" stroke-width="18" stroke-linecap="round"/>
+    <path d="M 1118,205 A 82,82 0 0,0 1118,325" fill="none" stroke="#EA580C" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 1262,205 A 82,82 0 0,1 1262,325" fill="none" stroke="#EA580C" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 1190.00,209.00 Q 1205.68,249.32 1246.00,265.00 Q 1205.68,280.68 1190.00,321.00 Q 1174.32,280.68 1134.00,265.00 Q 1174.32,249.32 1190.00,209.00 Z" fill="#EA580C"/>
+  </g>
+</svg>

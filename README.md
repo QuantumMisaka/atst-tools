@@ -1,5 +1,12 @@
 # ATST-Tools
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QuantumMisaka/atst-tools/main/docs/assets/atst-tools-icon-darkmode.svg">
+    <img src="https://raw.githubusercontent.com/QuantumMisaka/atst-tools/main/docs/assets/atst-tools-icon.svg" alt="ATST-Tools icon" width="120">
+  </picture>
+</div>
+
 [![Version](https://img.shields.io/badge/version-2.3.3-blue)](pyproject.toml)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue)](pyproject.toml)
 [![License](https://img.shields.io/badge/license-LGPL--v3-blue)](#license)
@@ -19,6 +26,10 @@ Examples: [GitHub](https://github.com/QuantumMisaka/atst-tools/tree/main/example
 · [Gitee](https://gitee.com/jamesmisaka/atst-tools/tree/main/examples).
 
 ## What You Can Run
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/QuantumMisaka/atst-tools/main/docs/assets/atst-tools-banner.svg" alt="Rough NEB path refined into a single-ended transition state" width="720">
+</p>
 
 | Workflow | `calculation.type` |
 | :--- | :--- |
