@@ -51,6 +51,7 @@ class AbacusNEB(NEB):
         **kwargs,
     ):
         """Initialize an ASE NEB object under the legacy ATST class name."""
+        self._real_forces = None
         super().__init__(
             images,
             k=k,
@@ -206,6 +207,17 @@ class AbacusNEB(NEB):
             spring1 = spring2
 
         return precon_forces.reshape((-1, 3))
+
+    @property
+    def real_forces(self):
+        """Return the last unconstrained forces gathered by ATST."""
+        return self._real_forces
+
+    @real_forces.setter
+    def real_forces(self, forces):
+        # ASE 3.28 initializes this attribute. ASE 3.30 provides its own
+        # read-only property backed by a different per-image cache.
+        self._real_forces = forces
 
     def iterimages(self):
         """Freeze interior images with cached stress when available."""
