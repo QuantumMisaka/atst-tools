@@ -190,6 +190,9 @@ fallback.
   prevents source shadowing. Reuse that helper in new Python subprocess tests.
   Explicit legacy forwarding tests may import compatibility paths, but they
   do not constitute a second implementation.
+- The NEB tests cover both ASE 3.28 and the current ASE release. `AbacusNEB`
+  owns the cache of unconstrained forces gathered by ATST for trajectory
+  output. The rough D2S path uses `DyNEB` with its default dynamic relaxation.
 - `ABACUSLITE_SNAPSHOT.md` and `PATCHES.md` retain frozen history. Paired
   acceptance wheel hashes, raw logs, and 2026-10-17 results remain in Git
   history. The old drift checker, vendored implementation CI, and snapshot

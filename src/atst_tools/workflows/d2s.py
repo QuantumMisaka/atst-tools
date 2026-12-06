@@ -357,7 +357,6 @@ class D2SWorkflow:
         neb = DyNEB(
             images,
             climb=climb,
-            dynamic_relaxation=True,
             fmax=fmax,
             method=algorism,
             parallel=False,
